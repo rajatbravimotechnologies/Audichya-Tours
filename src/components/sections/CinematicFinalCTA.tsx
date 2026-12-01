@@ -53,7 +53,7 @@ const ctaPackagePlaces: CTAPlace[] = [
   {
     title: "Fateh Sagar Lake & Rani Road",
     location: "Scenic Udaipur Lakeside Tour",
-    image: "/images/Fateh Sagar Lake.webp",
+    image: "/images/fateh sagar.jpg",
   },
   {
     title: "Badi Lake (Bahubali Hills)",

@@ -55,7 +55,7 @@ export const destinationsData: DestinationItem[] = [
     suggestedCab: "Local Sightseeing Cab",
     imagePlaceholderId: "fatehsagar",
     category: "local",
-    image: "/images/Fateh Sagar Lake.webp"
+    image: "/images/fateh sagar.jpg"
   },
   {
     id: "sajjangarh-monsoon-palace",
